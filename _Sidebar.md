@@ -1,3 +1,3 @@
 > # API
-Routes
-Integration
+> ---
+> Routes & integration
